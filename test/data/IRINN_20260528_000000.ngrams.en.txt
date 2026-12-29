@@ -1,0 +1,5 @@
+# synthetic GDELT ASR/OCR trigram & TV-Ngram fixture
+120	the quick brown
+240	public health update	5
+20260528	BBCNEWS	climate policy summit	14
+breaking news tonight	3

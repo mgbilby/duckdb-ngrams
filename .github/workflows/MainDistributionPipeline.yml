@@ -1,0 +1,21 @@
+# Standard DuckDB community-extension pipeline (C++ / CMake variant), mirroring
+# duckdb/extension-template, mgbilby/duckdb-marc21, mgbilby/duckdb-yorc, and
+# mgbilby/duckdb-viaf. The released extension builds against DuckDB v2.0.1.
+name: Main Extension Distribution Pipeline
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-${{ github.head_ref || '' }}-${{ github.base_ref || '' }}
+  cancel-in-progress: true
+
+jobs:
+  duckdb-stable-build:
+    name: Build extension binaries
+    uses: duckdb/extension-ci-tools/.github/workflows/_extension_distribution.yml@v2.0-cyanoptera
+    with:
+      duckdb_version: v2.0.1
+      ci_tools_version: v2.0-cyanoptera
+      extension_name: ngram

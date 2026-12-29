@@ -1,0 +1,27 @@
+duckdb-ngrams
+Copyright © 2026 Mark G. Bilby. Licensed under the MIT License
+(see LICENSE). https://github.com/mgbilby/duckdb-ngrams
+
+Specifications
+--------------
+Written from public format documentation only:
+  - Google Books Ngrams export formats: v3 (20200217) wide TSV, v2 (20120701)
+    tall TSV, v1 (20090715) tall TSV, and `total_counts` summaries
+  - Google Universal POS tagset (12-tag set used in Google Books Ngrams exports)
+  - Static 2-column frequency list format (`ngram\tcount`, e.g. Google Web 1T)
+  - Google Books Syntactic Ngrams wide TSV format (`word/POS/dep/head_idx`)
+  - GDELT TV-NGRAM 4-column summaries and ASR/OCR trigram text dumps
+
+No code or bulk corpus data was copied from Google or the GDELT Project.
+`duckdb-ngrams` is an independent open-source project and is not affiliated with,
+endorsed by, or sponsored by Google or the GDELT Project. Bulk dumps are
+published separately by their respective providers under their own terms (for
+example, CC BY 3.0 for Google Books Ngrams).
+
+Test data
+---------
+test/data/sample_ngrams_v3.tsv, sample_ngrams_v2.tsv, sample_ngrams_v1.tsv,
+sample_total_counts.txt, sample_counts.tsv, sample_syntactic.tsv,
+IRINN_20260528_000000.ngrams.en.txt
+  Tiny hand-written synthetic fixtures modelling the documented layouts.
+  Covered by this repository's MIT license.
